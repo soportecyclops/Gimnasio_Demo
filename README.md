@@ -1,34 +1,19 @@
-# Fragua Entrenamiento — gimnasio de fuerza
+# Fragua Entrenamiento — demo de gimnasio
 
-Demo de rubro **gimnasio** para el catálogo de Soporte Cyclops.
-El negocio es ficticio: el nombre, la dirección y el teléfono no corresponden
-a ningún comercio real.
+Demo de [Soporte Cyclops](https://www.soportecyclops.com.ar). Negocio ficticio. Vite + three.js + GSAP (ScrollTrigger, SplitText, DrawSVG) + Lenis.
 
-Publicada en https://www.soportecyclops.com.ar/demos/
+- **Barra olímpica 3D** con shaders y bloom: los discos se cargan con el scroll (20 → 140 kg) mientras se cuenta cómo se entrena.
+- **Armá tu barra**: nivel + objetivo + días por semana → barra cargada, plan recomendado y semana de prueba ya armada.
+- **Reserva en cinco pasos** con elección de entrenador (o "sin preferencia"), horarios de grupo y disponibilidad de ejemplo.
+- Mapa de Google, cursor propio, degradación sin JS / sin WebGL / con movimiento reducido.
 
-## Decisiones de diseño
+## Uso
 
-- **Paleta:** negro, lima ácida y gris
-- **Tipografía:** Archivo Black + Barlow
-- **Radio:** 0px
-- **Sin fotografías:** la página está resuelta con tipografía, color y
-  composición. Cuando haya fotos del cliente, los lugares naturales son el
-  hero y la sección de contenido principal.
+```
+npm install
+npm run dev      # desarrollo
+npm run build    # genera dist/ (rutas relativas: sirve en cualquier subcarpeta)
+```
 
-Cada demo del catálogo tiene paleta, tipografía, radio y ritmo de espaciado
-propios. No comparten andamio: el argumento de venta es que ninguna se
-parece a la otra, así que el código tampoco.
-
-## Estructura
-
-- `index.html` — una sola página
-- `style.css` — tokens propios en `:root`, sin dependencias
-- `main.js` — menú móvil y validación del formulario con el error al lado
-  del campo, estado "enviando" y mensaje de éxito
-- `favicon.svg`
-
-## Accesibilidad
-
-Enlace para saltar al contenido, un solo `h1`, `:focus-visible` en todo lo
-enfocable, `:disabled` en los botones, área táctil de 44px,
-`prefers-reduced-motion` y cero desborde horizontal a 390px.
+El motor común de las demos está en `src/motor/`; lo propio de este negocio, en `src/config.js`, `src/scene.js` y `src/extra.js`.
+La disponibilidad de turnos es de ejemplo: en una web real se conecta con la agenda.

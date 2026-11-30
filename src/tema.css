@@ -1,0 +1,48 @@
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/archivo-black-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/barlow-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/barlow-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/barlow-700-normal.woff2') format('woff2')}
+
+/* Fragua: negro, lima ácida, cero radio. Titular de palo grueso, cuerpo condensado. */
+:root{
+  --noche:#09090b;--noche-alto:#131316;--noche-medio:#1c1c21;--noche-rgb:9 9 11;
+  --crudo:#fafafa;--crudo-hondo:#e4e4e7;--crudo-rgb:250 250 250;--suave:#d4d4d8;
+  --senal:#d4ff47;--senal-viva:#d4ff47;--senal-os:#4d6200;--viva-rgb:212 255 71;
+  --ok:#d4ff47;--ok-rgb:212 255 71;--acento2-rgb:255 90 31;--acento2-os:#7a2d10;
+  --gris:#a1a1aa;--linea:rgb(250 250 250/.14);
+  --tit:'Archivo Black',Impact,'Arial Black',sans-serif;
+  --dato:'Barlow',system-ui,-apple-system,sans-serif;
+}
+body,p,li,td,th,summary,label,input,select,textarea,button{font-family:var(--dato)}
+body{font-weight:500}
+h1,h2,h3,.sello b,.tiempo__n,.oficio__cifra b,.intro__marca{font-weight:400}
+h1,h2,h3{letter-spacing:-.01em}
+.dato,.rotulo,.chapa,.estado,.libre,.golpe,.pasos li,.nota,.chip span,.hud,.tiempos__cuenta,.saltar{font-family:var(--dato);font-weight:700}
+.golpe,.chip input:checked+span,.barbero__marca,.rutas .turno{color:#09090b}
+.rutas .turno{background:var(--senal)}
+.chip input:checked+span{background:var(--senal);border-color:var(--senal)}
+.ir-al-grano{color:#09090b}
+.avatar{color:#09090b;font-family:var(--tit);font-weight:400}
+.cierre{background:var(--crudo)}
+.cierre h2,.cierre h3,.cierre p,.cierre a{color:#09090b}
+.cierre h3{color:var(--senal-os)}
+.cierre__legal p{color:#52525b}
+.cierre .mapa .golpe--fantasma{color:#09090b;border-color:#09090b}
+
+/* Armá tu barra */
+.armar__escena{aspect-ratio:auto;max-height:none;max-width:34rem;display:grid;gap:1.2rem;align-content:start;padding:1.4rem;border:1px solid var(--linea);background:linear-gradient(180deg,var(--noche-medio),var(--noche))}
+.barra-svg{width:100%;height:auto;overflow:visible}
+.kg{fill:var(--senal-viva);font:400 44px var(--tit)}
+.kg-sub{fill:var(--gris);font:500 11px var(--dato);letter-spacing:.06em}
+.semana{list-style:none;margin:0;padding:0;display:flex;justify-content:center;gap:.5rem}
+.semana li{display:grid;place-items:center;width:2.4rem;height:2.4rem;border:1px solid var(--linea);font:700 .8rem var(--dato);color:var(--gris);transition:background .3s,color .3s,border-color .3s}
+.semana li.on{background:var(--senal);border-color:var(--senal);color:#09090b}
+
+/* Horarios */
+.tabla-h{width:100%;border-collapse:collapse;margin-top:2rem;font-family:var(--dato)}
+.tabla-h caption{text-align:left;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tabla-h th,.tabla-h td{padding:1rem .8rem;border-bottom:1px solid var(--linea);text-align:left;font-size:1.02rem}
+.tabla-h thead th{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--senal-viva)}
+.tabla-h tbody th{font-weight:700}
+.tabla-h td{color:var(--suave)}
+.hero h1{line-height:.9}
