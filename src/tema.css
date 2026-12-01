@@ -49,4 +49,4 @@ h1,h2,h3{letter-spacing:-.01em}
 
 .golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
 
-h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
+h1{font-size:clamp(2rem,min(5.4vw,8vh),5.2rem)!important}
